@@ -1,4 +1,4 @@
-# 💫 About Me:
+💫 About Me:
 I'm a passionate Full-Stack MERN Developer and Software Engineering student currently pursuing my degree in the 7th semester at COMSATS University Islamabad. I enjoy building scalable web applications, modern user experiences, and AI-powered solutions that solve real-world problems.<br><br>🚀 What I Work With<br>Frontend: React.js, Next.js<br>Backend: Node.js, NestJS, Express.js<br>Databases: MongoDB, PostgreSQL, MySQL<br>AI & Automation: AI integrations, RAG-based applications, chatbots<br>Other Skills: REST APIs, Authentication Systems, Full-Stack Architecture, Deployment<br><br>I love exploring new technologies, improving my development workflow, and creating clean, production-ready applications. Alongside full-stack development, I also work on small AI chatbot systems and intelligent web solutions.<br><br>Currently focused on:<br><br>Building modern full-stack applications<br>Learning advanced backend architecture<br>Integrating AI into web platforms<br>Creating scalable and user-friendly products
 
 
