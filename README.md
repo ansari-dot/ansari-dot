@@ -1,18 +1,53 @@
-# 💫 About Me:
-I'm a passionate Full-Stack MERN Developer and Software Engineering student currently pursuing my degree in the 7th semester at COMSATS University Islamabad. I enjoy building scalable web applications, modern user experiences, and AI-powered solutions that solve real-world problems.<br><br>🚀 What I Work With<br>Frontend: React.js, Next.js<br>Backend: Node.js, NestJS, Express.js<br>Databases: MongoDB, PostgreSQL, MySQL<br>AI & Automation: AI integrations, RAG-based applications, chatbots<br>Other Skills: REST APIs, Authentication Systems, Full-Stack Architecture, Deployment<br><br>I love exploring new technologies, improving my development workflow, and creating clean, production-ready applications. Alongside full-stack development, I also work on small AI chatbot systems and intelligent web solutions.<br><br>Currently focused on:<br><br>Building modern full-stack applications<br>Learning advanced backend architecture<br>Integrating AI into web platforms<br>Creating scalable and user-friendly products
+<div align="center">
 
+# Hi, I'm Ansari 👋
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://web.facebook.com/profile.php?id=100035595278308) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/arsalanansari955/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/arsalan-ansari-4a2a0826b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:0349ansari@gmail.com) 
+### Full-Stack Developer · Software Engineering Student
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ansari-dot&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ansari-dot&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ansari-dot&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build thoughtful, scalable web applications with the **MERN stack** and enjoy turning ideas into reliable, user-friendly products.
+
+[![GitHub followers](https://img.shields.io/github/followers/ansari-dot?label=Follow&style=for-the-badge&logo=github&logoColor=white&color=181717)](https://github.com/ansari-dot)
+[![Profile views](https://komarev.com/ghpvc/?username=ansari-dot&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)](https://github.com/ansari-dot)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ansari-dot&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+- 🎓 Studying **Software Engineering at COMSATS University Islamabad**
+- 💻 Focused on **full-stack web development** and the **MERN ecosystem**
+- 🧭 Interested in building clean, maintainable applications and learning by shipping real projects
+- 🤝 Open to collaborating on useful products and sharing ideas with fellow developers
+
+## Technologies
+
+<div align="center">
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+
+</div>
+
+## GitHub Dashboard
+
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=ansari-dot&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/ansari-dot)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ansari-dot&layout=compact&hide_border=true&theme=transparent)](https://github.com/ansari-dot)
+
+[![Contribution streak](https://streak-stats.demolab.com?user=ansari-dot&hide_border=true&theme=transparent)](https://github.com/ansari-dot)
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for stopping by — let's build something great.
+
+</div>
