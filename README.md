@@ -1,66 +1,102 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:1d4ed8&height=190&section=header&text=ARSALAN%20ANSARI&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING%20STUDENT&descAlignY=68&descSize=15" alt="Arsalan Ansari — Full-Stack Developer" width="100%" />
-
 # Arsalan Ansari
 
-**Full-Stack Developer | Software Engineering Student**  
+### Full-Stack Developer · Software Engineering Student
+
+**Building practical web products and exploring applied AI.**
+
+[Portfolio](https://3novatortech.com) &nbsp;·&nbsp; [GitHub](https://github.com/ansari-dot) &nbsp;·&nbsp; [Email](mailto:0349ansari@gmail.com)
+
 COMSATS University Islamabad
 
-[Website](https://3novatortech.com) · [Email](mailto:0349ansari@gmail.com) · [GitHub](https://github.com/ansari-dot)
-
 </div>
 
 ---
 
-## About
+## Profile
 
-I’m a full-stack developer and software engineering student at COMSATS University Islamabad. I build web applications across the stack, from responsive React interfaces to Node.js APIs and database-backed services. My project work includes e-commerce, placement management, and an AI clothing-recognition workspace.
+I’m Arsalan, a full-stack developer and software engineering student at COMSATS University Islamabad. I work across frontend and backend development, building responsive interfaces, REST APIs, and data-backed applications. My public project work spans e-commerce, placement workflows, and computer-vision tooling.
 
-## Technical Skills
+## Technology
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
+<table>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td><img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td><img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="Express.js" src="https://img.shields.io/badge/Express.js-111827?style=flat-square&logo=express&logoColor=white"> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"> <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square"></td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><strong>Tools &amp; systems</strong></td>
+    <td><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827"> <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-475569?style=flat-square"></td>
+  </tr>
+</table>
 
-**Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-111827?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square)
+## Selected Projects
 
-**Databases**  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### Zaitoon Pakistan · Full-stack commerce
 
-**Tools & Platforms**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827) ![CI/CD](https://img.shields.io/badge/CI%2FCD-475569?style=flat-square)
+A full-stack e-commerce platform with a customer storefront, operations admin panel, and Node.js/Express REST API. Its documented capabilities include catalog and inventory management, guest checkout, order tracking, coupon workflows, and administrative order dispatch.
 
-## Featured Projects
+**Stack:** React 19, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB  
+[Open repository](https://github.com/ansari-dot/olive)
 
-### [Zaitoon Pakistan](https://github.com/ansari-dot/olive)
-Full-stack e-commerce platform with a customer storefront, admin portal, and REST API. The repository documents React, TypeScript, Vite, Tailwind CSS, Node.js, Express, and MongoDB across its components.
+<p align="center">
+  <a href="https://github.com/ansari-dot/olive">
+    <img src="https://raw.githubusercontent.com/ansari-dot/olive/main/frontend/public/assets/images/hero_zaitoon_olive_grove_1794763964188.jpg" alt="Olive grove image used in the Zaitoon Pakistan storefront" width="720" />
+  </a>
+</p>
 
-### [Placement Portal](https://github.com/ansari-dot/placement-portal)
-Placement management portal for student rosters, internship requests, appointments, job listings, partner management, and administrative workflows. Built with React, Express, MongoDB, and Redux Toolkit.
+### Placement Portal · Workflow management
 
-### [ReWearX AI Engine](https://github.com/ansari-dot/AI-Engine)
-Standalone computer-vision workspace for clothing recognition and structured listing data, with a documented multi-stage pipeline for image quality checks, garment classification, attribute extraction, and validation.
+A placement-management portal covering student rosters, internship requests, appointment scheduling, job listings, industry partners, and administrative workflows. Its README documents a React frontend with an Express and MongoDB backend.
 
-## GitHub Dashboard
+**Stack:** React, Redux Toolkit, Node.js, Express, MongoDB  
+[Open repository](https://github.com/ansari-dot/placement-portal)
+
+### ReWearX AI Engine · Computer vision
+
+A standalone Python workspace for clothing recognition and structured listing data. The documented design separates image quality checks, garment localization and classification, visual attribute extraction, and schema validation into a multi-stage pipeline.
+
+**Stack:** Python, PyTorch, Transformers, Pydantic  
+[Open repository](https://github.com/ansari-dot/AI-Engine)
+
+> The featured repositories do not currently expose dedicated interface screenshots in their READMEs. The Zaitoon image above is an existing project asset, not a fabricated application screenshot.
+
+## GitHub
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=ansari-dot&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/ansari-dot)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ansari-dot&layout=compact&hide_border=true&theme=transparent)](https://github.com/ansari-dot)
+<a href="https://github.com/ansari-dot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ansari-dot&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark">
+    <img alt="GitHub account statistics for ansari-dot" src="https://github-readme-stats.vercel.app/api?username=ansari-dot&show_icons=true&hide_border=true&rank_icon=github&theme=default">
+  </picture>
+</a>
+<a href="https://github.com/ansari-dot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ansari-dot&layout=compact&hide_border=true&theme=github_dark">
+    <img alt="Most-used languages in public repositories for ansari-dot" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansari-dot&layout=compact&hide_border=true&theme=default">
+  </picture>
+</a>
 
-[![Contribution streak](https://streak-stats.demolab.com?user=ansari-dot&hide_border=true&theme=transparent)](https://github.com/ansari-dot)
+[![Contribution streak](https://streak-stats.demolab.com?user=ansari-dot&hide_border=true&theme=default)](https://github.com/ansari-dot)
 
 </div>
 
-## Contribution Activity
-
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ansari-dot&bg_color=ffffff00&color=64748b&line=2563eb&point=1d4ed8&area=true&hide_border=true)](https://github.com/ansari-dot?tab=overview)
+GitHub's native contribution calendar is available on [my profile](https://github.com/ansari-dot) and reflects activity directly from GitHub.
 
 ---
 
 <div align="center">
 
-[Portfolio](https://3novatortech.com) · [Contact](mailto:0349ansari@gmail.com) · [GitHub](https://github.com/ansari-dot)
+[3novatortech.com](https://3novatortech.com) &nbsp;·&nbsp; [GitHub](https://github.com/ansari-dot) &nbsp;·&nbsp; [Email](mailto:0349ansari@gmail.com)
 
 </div>
